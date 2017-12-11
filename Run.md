@@ -44,8 +44,27 @@ You'll also have to use different ports for each running instance of Eclair. To 
 
 #### Print to stdout when running
 
-If you wish to log in the console in addition to `eclair.log`, add the `eclair.printToConsole` parameter.
+If you wish to log in the console in addition to `eclair.log`, add the `eclair.printToConsole` parameter. In addition,
+eclair logs are found in the `datadir` directory, in the `eclair.log` file.
 
-## Eclair logs
+## Docker
 
-Eclair logs are found in the `datadir` directory, in the `eclair.log` file.
+Up-to-date Dockerfile images are available on Docker Hub for a **dockerized eclair-node**.
+
+Basic usage:
+
+```bash
+docker run -ti --rm acinq\eclair
+```
+
+You can use the JAVA_OPTS environment variable to set arguments to eclair-node:
+
+```bash
+$ docker run -ti --rm -e "JAVA_OPTS=-Xmx512m -Declair.api.binding-ip=0.0.0.0 -Declair.node-alias=node-pm -Declair.printToConsole" acinq\eclair
+```
+
+If you want to persist the data directory, you can share a volume on your host with the -v argument: 
+
+```bash
+$ docker run -ti --rm -v "/path_on_host:/data" -e "JAVA_OPTS=..." acinq\eclair
+```
