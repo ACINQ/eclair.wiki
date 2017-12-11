@@ -6,7 +6,7 @@ Go to [our Gitter](https://gitter.im/ACINQ/eclair) if you have any questions!
 * [Run](https://github.com/ACINQ/eclair/wiki/Run)
 * [Configure](https://github.com/ACINQ/eclair/wiki/Configure)
 * [Usage instructions](https://github.com/ACINQ/eclair/wiki/Usage)
-* [API](https://github.com/ACINQ/eclair/wiki/API)
+* [API](https://github.com/ACINQ/eclair/wiki/JSON-RPC-API)
 
 ### Tools
 
