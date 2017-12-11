@@ -15,7 +15,7 @@ This will start your node with the basic configuration, its data directory point
 
 ## Run with advanced options
 
-For advanced use cases you can change the way the eclair node is started through Java environment variables. Most users won't need this and can skip this section. If you simply want to change your node's internal configuration, please see the [Configure](https://github.com/ACINQ/eclair-private/wiki/Configure) page.
+For advanced use cases you can change the way the eclair node is started through Java environment variables. Most users won't need this and can skip this section. If you simply want to change your node's internal configuration, please see the [Configure](https://github.com/ACINQ/eclair/wiki/Configure) page.
 
 For users with the autoinstall version, you can set Java parameter by right clicking on the Eclair shortcut and add the parameter at the end of the target input field.
 
@@ -40,7 +40,7 @@ java -jar eclair-node-<version>.jar -Declair.datadir="/path/to/custom/eclair/dat
 
 If you want to run several instance of eclair on the same machine, you'll have to use a separate `datadir` for each node. Use the `eclair.datadir` parameter as seen above.
 
-You'll also have to use different ports for each running instance of Eclair. To do so, please take a look at the [Configure](https://github.com/ACINQ/eclair-private/wiki/Configure) page.
+You'll also have to use different ports for each running instance of Eclair. To do so, please take a look at the [Configure](https://github.com/ACINQ/eclair/wiki/Configure) page.
 
 #### Print to stdout when running
 
