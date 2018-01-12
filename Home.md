@@ -17,7 +17,7 @@
 
 * Announcement: https://medium.com/@ACINQ/announcing-eclair-wallet-a8d8c136fc7e 
 
-*Note:* Android source code is not yet posted publicly (2017-11-13).
+*Note:* Android source code is not yet public.
 
 ---
 
