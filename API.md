@@ -1,4 +1,11 @@
-Eclair API listens on the `eclair.api.port` port set in the [configuration](https://github.com/ACINQ/eclair/wiki/Configure). This API exposes all the necessary methods to read the current state of the node, open/close channels and send/receive payments.
+Eclair can setup a JSON-RPC API on the `eclair.api.port` port set in the [configuration](https://github.com/ACINQ/eclair/wiki/Configure). You first need to enable it:
+
+```
+eclair.api.enabled=true
+eclair.api.password="changeit"
+```
+
+This API exposes all the necessary methods to read the current state of the node, open/close channels and send/receive payments.
 
   method        |  params                                                    | description
  ------------- |------------------------------------------------------------|-----------------------------------------------------------
