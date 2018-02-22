@@ -4,7 +4,7 @@
 * [Run](https://github.com/ACINQ/eclair/wiki/Run)
 * [Configure](https://github.com/ACINQ/eclair/wiki/Configure)
 * [Usage instructions](https://github.com/ACINQ/eclair/wiki/Usage)
-* [API](https://github.com/ACINQ/eclair/wiki/JSON-RPC-API)
+* [API](https://github.com/ACINQ/eclair/wiki/API)
 
 ### Eclair Wallet Testnet (Android)
 
