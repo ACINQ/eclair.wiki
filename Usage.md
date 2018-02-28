@@ -1,6 +1,8 @@
 ## Command line with eclair-cli
 
-An `eclair-cli` helper file is available [here](https://github.com/ACINQ/eclair/blob/master/eclair-core/eclair-cli). The following command will list the available calls to open/close a channel, send/receive a LN payment.
+A bash `eclair-cli` helper file is available [here](https://github.com/ACINQ/eclair/blob/master/eclair-core/eclair-cli). The following command will list the available calls to open/close a channel, send/receive a LN payment.
+
+You must first enable the [JSON-RPC API](https://github.com/ACINQ/eclair/wiki/API). Then simply run:
 
 ```shell
 
