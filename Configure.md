@@ -2,7 +2,7 @@ Eclair reads its configuration from the `eclair.conf` file located in the `datad
 
 ## Change your node's configuration
 
-The first step is to **actually create the configuration file**. Go to `datadir` and create a file name `eclair.conf`. Encoding should be UTF-8.
+The first step is to **actually create the configuration file**. Go to `datadir` and create a file named `eclair.conf`. Encoding should be UTF-8.
 
 Options are set as key-value pairs. The syntax follows the [HOCON syntax](https://github.com/lightbend/config/blob/master/HOCON.md). Value do not need to be surrounded by quotes, except if they contain special characters.
 
