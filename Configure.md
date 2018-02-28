@@ -27,12 +27,14 @@ eclair.node-color=49daaa
 
 Here are some of the most common options:
 
-name                         | description               | default value
------------------------------|---------------------------|--------------
- eclair.server.port          | Lightning TCP port        | 9735
- eclair.api.port             | API HTTP port             | 8080
- eclair.bitcoind.rpcuser     | Bitcoin Core RPC user     | foo
- eclair.bitcoind.rpcpassword | Bitcoin Core RPC password | bar
- eclair.bitcoind.zmq         | Bitcoin Core ZMQ address  | tcp://127.0.0.1:29000
+name                         | description                              | default value
+-----------------------------|------------------------------------------|--------------
+ eclair.server.port          | Lightning TCP port                       | 9735
+ eclair.api.port             | API HTTP port                            | 8080
+ eclair.api.enabled          | Enables the JSON RPC API                 | false
+ eclair.api.password         | Password protecting the API (BASIC auth) | false
+ eclair.bitcoind.rpcuser     | Bitcoin Core RPC user                    | foo
+ eclair.bitcoind.rpcpassword | Bitcoin Core RPC password                | bar
+ eclair.bitcoind.zmq         | Bitcoin Core ZMQ address                 | tcp://127.0.0.1:29000
 
 &rarr; see [`reference.conf`](https://github.com/ACINQ/eclair/blob/master/eclair-core/src/main/resources/reference.conf) for full reference. There are many more options!
