@@ -5,6 +5,7 @@
 * [Configure](https://github.com/ACINQ/eclair/wiki/Configure)
 * [Usage instructions](https://github.com/ACINQ/eclair/wiki/Usage)
 * [API](https://github.com/ACINQ/eclair/wiki/API)
+* [FAQ](https://github.com/ACINQ/eclair/wiki/FAQ)
 
 ### Eclair Wallet Testnet (Android)
 
