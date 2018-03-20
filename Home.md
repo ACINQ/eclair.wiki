@@ -14,7 +14,7 @@
 
  version    | signature
  -----------|---------------------------------
- [0.2.4](https://s3-eu-west-1.amazonaws.com/acinq.co/assets/wallet/eclair-wallet-0.2.4.apk) (2018-03-20) | [PGP signature](https://s3-eu-west-1.amazonaws.com/acinq.co/assets/wallet/eclair-wallet-0.2.4.apk.asc)
+ [0.2.4](https://acinq.co/assets/wallet/eclair-wallet-0.2.4.apk) (2018-03-20) | [PGP signature](https://acinq.co/assets/wallet/eclair-wallet-0.2.4.apk.asc)
 
 Releases are signed with key [E434ED292E85643A](https://acinq.co/pgp/6AA45A4C209A2D3064CF66BEE434ED292E85643A.asc), hosted on our website. This is the same key @pm47 uses to sign his commits ([example](https://github.com/ACINQ/eclair/commit/dbb4f5b467ef6af3f1337a2ffee0a4d0a035ab38)).
 
