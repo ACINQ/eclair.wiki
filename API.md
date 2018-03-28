@@ -43,25 +43,24 @@ Your node listens on 8081. You want to open a 140 mBTC channel with `endurance.a
 
 ```shell
 curl -X POST \
-  http://127.0.0.1:8081/ \
   -H 'content-type: application/json' \
-  -H 'authorization: Basic xxxxxxxxx' \
+  -u :api_password \
   -d '{
     "jsonrpc": "2.0",
     "method": "connect",
     "params": [
       "03933884aaf1d6b108397e5efe5c86bcf2d8ca8d2f700eda99db9214fc2712b134@endurance.acinq.co:9735"
     ]
-}'
+  }' \
+  http://127.0.0.1:8081
 ```
 
 2/ Open a channel with this node
 
 ```shell
 curl -X POST \
-  http://127.0.0.1:8081/ \
   -H 'content-type: application/json' \
-  -H 'authorization: Basic xxxxxxxxx' \
+  -u :api_password \
   -d '{
     "jsonrpc": "2.0",
     "method": "open",
@@ -70,7 +69,8 @@ curl -X POST \
       14000000,
       3000000000
     ]
-}'
+  }' \
+  http://127.0.0.1:8081
 ```
 
 Feeling tired of writing all these `curls`? Good news, a CLI bash file is available. It uses this API to interact with your node. More infos [here](https://github.com/ACINQ/eclair/wiki/Usage).
