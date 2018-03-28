@@ -7,8 +7,8 @@ eclair.api.password="changeit"
 
 This API exposes all the necessary methods to read the current state of the node, open/close channels and send/receive payments.
 
-  method        |  params                                                    | description
- ------------- |------------------------------------------------------------|-----------------------------------------------------------
+  method       |  params                                                    | description
+ ------------- |------------------------------------------------------------|-------------
   getinfo      |                                                            | return basic node information (id, chain hash, current block height) 
   connect      | nodeId, host, port                                         | open a secure connection to a lightning node
   connect      | uri                                                        | open a secure connection to a lightning node
@@ -73,4 +73,4 @@ curl -X POST \
 }'
 ```
 
-A CLI is also available. It uses this API to interact with your node. More infos [here](https://github.com/ACINQ/eclair/wiki/Usage)
+Feeling tired of writing all these `curls`? Good news, a CLI bash file is available. It uses this API to interact with your node. More infos [here](https://github.com/ACINQ/eclair/wiki/Usage).
