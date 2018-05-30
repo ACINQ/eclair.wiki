@@ -5,6 +5,14 @@ eclair.api.enabled=true
 eclair.api.password="changeit"
 ```
 
+:rotating_light: **Attention:** Eclair's API should NOT be accessible from the outside world (similarly to Bitcoin Core API).
+
+## Payment notification
+
+Eclair accepts websocket connection on `ws://localhost:<port>/ws`, and emits a message containing the payment hash of a payment when receiving a payment.
+
+## API calls
+
 This API exposes all the necessary methods to read the current state of the node, open/close channels and send/receive payments.
 
   method       |  params                                                    | description
@@ -33,7 +41,6 @@ This API exposes all the necessary methods to read the current state of the node
   close        | channelId                                                  | close a channel
   close        | channelId, scriptPubKey                                    | close a channel and send the funds to the given scriptPubKey
   help         |                                                            | display available methods
-
 
 #### Example: open a channel
 
