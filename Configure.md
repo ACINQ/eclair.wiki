@@ -1,4 +1,6 @@
-Eclair reads its configuration from the `eclair.conf` file located in the `datadir` directory. By default, `datadir` is `~/.eclair`. You can override this through a parameter when launching eclair, detailed informations are available [here](https://github.com/ACINQ/eclair/wiki/Run#change-the-data-directory).
+Eclair reads its configuration from the `eclair.conf` file located in the `datadir` directory. By default, `datadir` is `~/.eclair` (On Windows, that means `C:\Users\YOUR_NAME\.eclair`).
+
+**NB:** If you want to change the default datadir directory, head [to this page](https://github.com/ACINQ/eclair/wiki/Run#change-the-data-directory) for instructions.
 
 ## Change your node's configuration
 
@@ -23,8 +25,9 @@ name                         | description                              | defaul
 
 &rarr; see [`reference.conf`](https://github.com/ACINQ/eclair/blob/master/eclair-core/src/main/resources/reference.conf) for full reference. There are many more options!
 
+## Examples
 
-**Example**
+#### Basic
 
 This is a common configuration file which overrides the default server port, node's label and node's color:
 
@@ -41,10 +44,12 @@ eclair.node-color=49daaa
 
 ```
 
-To make your node public and accessible from the outside world, add a public ip:
+#### Public node
+
+To make your node public, add a public ip:
 
 ```shell
-
 eclair.server.public-ips=[x.x.x.x]
-
 ```
+
+You'll also have to make sure that the node is accessible from the outside world (port forwarding, firewall,...).
