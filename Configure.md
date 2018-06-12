@@ -41,7 +41,7 @@ eclair.node-color=49daaa
 
 ```
 
-To make your node public and accessible from the outside world, add a public ip
+To make your node public and accessible from the outside world, add a public ip:
 
 ```shell
 
