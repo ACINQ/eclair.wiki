@@ -20,7 +20,8 @@ name                         | description                              | defaul
  eclair.api.password         | Password protecting the API (BASIC auth) | false
  eclair.bitcoind.rpcuser     | Bitcoin Core RPC user                    | foo
  eclair.bitcoind.rpcpassword | Bitcoin Core RPC password                | bar
- eclair.bitcoind.zmq         | Bitcoin Core ZMQ address                 | tcp://127.0.0.1:29000
+ eclair.bitcoind.zmqblock    | Bitcoin Core ZMQ block address           | "tcp://127.0.0.1:29000"
+ eclair.bitcoind.zmqtx       | Bitcoin Core ZMQ tx address              | "tcp://127.0.0.1:29000"
  eclair.server.public-ips    | List of node public ip                   | _no default_
 
 &rarr; see [`reference.conf`](https://github.com/ACINQ/eclair/blob/master/eclair-core/src/main/resources/reference.conf) for full reference. There are many more options!
