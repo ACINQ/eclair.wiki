@@ -30,7 +30,7 @@ This API exposes all the necessary methods to read the current state of the node
   allupdates   |                                                            | list all channels updates
   allupdates   | nodeId                                                     | list all channels updates for this nodeId
   checkinvoice | paymentRequest                                             | returns content of a lightning payment request
-  findroute    | paymentRequest or nodeId                                   | checks if there is a valid payment route for this payment request or node id, and returns the route
+  findroute    | [paymentRequest], [paymentRequest, amountMsat], [nodeId, amountMsat] | returns nodes and channels of route if there is any
   receive      | description                                                | generate a payment request without a required amount (can be useful for donations)
   receive      | amountMsat, description                                    | generate a payment request for a given amount
   send         | amountMsat, paymentHash, nodeId                            | send a payment to a lightning node
