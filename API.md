@@ -1,4 +1,4 @@
-Eclair can setup a JSON-RPC API on the `eclair.api.port` port set in the [configuration](https://github.com/ACINQ/eclair/wiki/Configure). You first need to enable it:
+Eclair can setup a JSON API on the `eclair.api.port` port set in the [configuration](https://github.com/ACINQ/eclair/wiki/Configure). You first need to enable it:
 
 ```
 eclair.api.enabled=true
