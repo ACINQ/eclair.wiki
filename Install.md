@@ -8,8 +8,8 @@ Eclair is supported on the following platforms:
 
 ### Prerequisites
 
-* Java [JRE 1.8](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html). Note that if you are using the windows installer, the JRE is included in the package.
-* [Bitcoin Core](https://github.com/bitcoin/bitcoin) 0.14+: _synchronized_, _segwit-ready_, **_zeromq-enabled_**, _non-pruning_, _tx-indexing_ [Bitcoin Core](https://github.com/bitcoin/bitcoin) node. This means that on Windows you will need Bitcoin Core 0.14+. 
+* Java [OpenJDK 11](https://jdk.java.net/11/).
+* [Bitcoin Core](https://github.com/bitcoin/bitcoin) 0.16.3 or newer: _synchronized_, _segwit-ready_, **_zeromq-enabled_**, _non-pruning_, _tx-indexing_ [Bitcoin Core](https://github.com/bitcoin/bitcoin) node. 
 
 See below for the minimal required bitcoin configuration.
 
@@ -36,8 +36,6 @@ eclair-node-<version>.jar
 # With a User Interface
 eclair-node-gui-<version>.jar
 ```
-
-:warning: On linux if you are using the OpenJDK JRE and want to run Eclair with a GUI, you will need to build OpenJFX yourself.
 
 ## Autoinstaller (Windows only)
 
