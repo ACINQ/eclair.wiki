@@ -16,7 +16,7 @@ name                         | description                              | defaul
 -----------------------------|------------------------------------------|--------------
  eclair.server.port          | Lightning TCP port                       | 9735
  eclair.api.port             | API HTTP port                            | 8080
- eclair.api.enabled          | Enables the JSON RPC API                 | false
+ eclair.api.enabled          | Enables the JSON API                     | false
  eclair.api.password         | Password protecting the API (BASIC auth) | false
  eclair.bitcoind.rpcuser     | Bitcoin Core RPC user                    | foo
  eclair.bitcoind.rpcpassword | Bitcoin Core RPC password                | bar
