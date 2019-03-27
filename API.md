@@ -23,15 +23,8 @@ Your node listens on 8081. You want to open a 140 mBTC channel with `endurance.a
 
 ```shell
 curl -X POST \
-  -H 'content-type: application/json' \
   -u :api_password \
-  -d '{
-    "jsonrpc": "2.0",
-    "method": "connect",
-    "params": [
-      "03933884aaf1d6b108397e5efe5c86bcf2d8ca8d2f700eda99db9214fc2712b134@endurance.acinq.co:9735"
-    ]
-  }' \
+  -F uri="03933884aaf1d6b108397e5efe5c86bcf2d8ca8d2f700eda99db9214fc2712b134@endurance.acinq.co:9735"  \
   http://127.0.0.1:8081
 ```
 
@@ -39,17 +32,9 @@ curl -X POST \
 
 ```shell
 curl -X POST \
-  -H 'content-type: application/json' \
   -u :api_password \
-  -d '{
-    "jsonrpc": "2.0",
-    "method": "open",
-    "params": [
-      "03933884aaf1d6b108397e5efe5c86bcf2d8ca8d2f700eda99db9214fc2712b134",
-      14000000,
-      3000000000
-    ]
-  }' \
+  -F nodeId=03933884aaf1d6b108397e5efe5c86bcf2d8ca8d2f700eda99db9214fc2712b134 \
+  -F fundingSatoshis=14000000 \
   http://127.0.0.1:8081
 ```
 
