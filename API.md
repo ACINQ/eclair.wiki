@@ -13,34 +13,7 @@ Eclair accepts websocket connection on `ws://localhost:<port>/ws`, and emits a m
 
 ## API calls
 
-This API exposes all the necessary methods to read the current state of the node, open/close channels and send/receive payments.
-
-  method       |  params                                                    | description
- ------------- |------------------------------------------------------------|-------------
-  getinfo      |                                                            | return basic node information (id, chain hash, current block height) 
-  connect      | nodeId, host, port                                         | open a secure connection to a lightning node
-  connect      | uri                                                        | open a secure connection to a lightning node
-  open         | nodeId, fundingSatoshis, pushMsat = 0, channelFlags = 0x01 | open a channel with another lightning node, by default push = 0 and channel is announced
-  peers        |                                                            | list existing local peers
-  channels     |                                                            | list existing local channels
-  channels     | nodeId                                                     | list existing local channels opened with a particular nodeId
-  channel      | channelId                                                  | retrieve detailed information about a given channel
-  allnodes     |                                                            | list all known nodes
-  allchannels  |                                                            | list all known channels
-  allupdates   |                                                            | list all channels updates
-  allupdates   | nodeId                                                     | list all channels updates for this nodeId
-  checkinvoice | paymentRequest                                             | returns content of a lightning payment request
-  findroute    | [paymentRequest], [paymentRequest, amountMsat], [nodeId, amountMsat] | returns nodes and channels of route if there is any
-  receive      | description                                                | generate a payment request without a required amount (can be useful for donations)
-  receive      | amountMsat, description                                    | generate a payment request for a given amount
-  send         | amountMsat, paymentHash, nodeId                            | send a payment to a lightning node
-  send         | paymentRequest                                             | send a payment to a lightning node using a BOLT11 payment request
-  send         | paymentRequest, amountMsat                                 | send a payment to a lightning node using a BOLT11 payment request and a custom amount
-  checkpayment | paymentHash                                                | returns true if the payment has been received, false otherwise
-  checkpayment | paymentRequest                                             | returns true if the payment has been received, false otherwise
-  close        | channelId                                                  | close a channel
-  close        | channelId, scriptPubKey                                    | close a channel and send the funds to the given scriptPubKey
-  help         |                                                            | display available methods
+This API exposes all the necessary methods to read the current state of the node, open/close channels and send/receive payments. For the full documentation please visit https://acinq.github.io/eclair
 
 #### Example: open a channel
 
