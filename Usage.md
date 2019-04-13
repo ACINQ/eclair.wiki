@@ -1,6 +1,19 @@
 # Command line with eclair-cli
 
-A CLI bash file is available [here](https://github.com/ACINQ/eclair/blob/master/eclair-core/eclair-cli). Note that you must first enable the [JSON API](https://github.com/ACINQ/eclair/wiki/API) to be able to use the CLI. 
+### Windows user
+
+On windows, you will have to install Bash first. We recommend installing Git Bash which is packed in the [Git installer from git-scm](https://git-scm.com/downloads).
+
+Then you'll have to install jq:
+
+- Get the latest windows version from https://stedolan.github.io/jq/download/
+- Rename the `jq-win64.exe` file to `jq.exe` and move it to `C:/Users/your_name/bin`
+
+## eclair-cli installation
+
+- Download the eclair-cli file from [our sources](https://github.com/ACINQ/eclair/blob/master/eclair-core/eclair-cli)
+- (optional) Move the file to `~/bin`
+- Enable the [JSON API](https://github.com/ACINQ/eclair/wiki/API) in your `eclair.conf` settings.
 
 Run this command to list the available calls:
 
@@ -15,8 +28,6 @@ Note that you may have to install jq first if it's not already installed on your
 ```shell
 sudo apt-get install jq
 ```
-
-Or go to https://stedolan.github.io/jq/download/ for detailed instructions.
 
 ## Example 1: open a channel with eclair-cli
 
