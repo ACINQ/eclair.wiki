@@ -36,7 +36,3 @@ eclair-node-<version>.jar
 # With a User Interface
 eclair-node-gui-<version>.jar
 ```
-
-## Autoinstaller (Windows only)
-
-The installer is available for Windows only. It will install Eclair in your Windows user's `AppData` folder and create a shortcut on your desktop pointing to the Eclair node `.exe` file.
