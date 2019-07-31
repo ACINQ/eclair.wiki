@@ -1,5 +1,3 @@
-For the Windows autoinstall version, running your node is pretty straightforward. The following instructions will assume that you are using a **manual installation**, i.e you are using the JAR file.
-
 ## Basic usage
 
 Go to the folder containing the Eclair JAR file and run the following command:
@@ -11,13 +9,11 @@ java -jar eclair-node-<version>.jar
 # With a User Interface
 java -jar eclair-node-gui-<version>.jar
 ```
-This will start your node with the basic configuration, its data directory pointing to `~/.eclair`. This data directory or `datadir` is the folder where eclair stores all its data, such as its configuration, the output logs, the database file...
+This will start your node with the basic configuration, its data directory pointing to `~/.eclair`. This data directory or `datadir` is the folder where eclair stores all its data, such as its configuration, your seed, the output logs, the database file...
 
 ## Run with advanced options
 
 For advanced use cases you can change the way the eclair node is started through Java environment variables. Most users won't need this and can skip this section. If you simply want to change your node's internal configuration, please see the [Configure](https://github.com/ACINQ/eclair/wiki/Configure) page.
-
-For users with the autoinstall version, you can set Java parameter by right clicking on the Eclair shortcut and add the parameter at the end of the target input field.
 
 #### Run Eclair GUI in headless mode
 
