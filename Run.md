@@ -9,7 +9,7 @@ java -jar eclair-node-<version>.jar
 # With a User Interface
 java -jar eclair-node-gui-<version>.jar
 ```
-This will start your node with the basic configuration, its data directory pointing to `~/.eclair`. This data directory or `datadir` is the folder where eclair stores all its data, such as its configuration, your seed, the output logs, the database file...
+This will start your node with the basic configuration, its data directory pointing to `~/.eclair`. This data directory or `datadir` is the folder where eclair stores all its data, such as its configuration, your seed, the output logs, the database...
 
 ## Run with advanced options
 
@@ -32,16 +32,54 @@ The default data directory is `~/.eclair`. You can change this with the `eclair.
 java -jar eclair-node-<version>.jar -Declair.datadir="/path/to/custom/eclair/data/folder"
 ```
 
-#### Run several instances of Eclair on the same host
-
-If you want to run several instance of eclair on the same machine, you'll have to use a separate `datadir` for each node. Use the `eclair.datadir` parameter as seen above.
-
-You'll also have to use different ports for each running instance of Eclair. To do so, please take a look at the [Configure](https://github.com/ACINQ/eclair/wiki/Configure) page.
-
 #### Print to stdout when running
 
 If you wish to log in the console in addition to `eclair.log`, add the `eclair.printToConsole` parameter. In addition,
 eclair logs are found in the `datadir` directory, in the `eclair.log` file.
+
+```shell
+java -jar eclair-node-<version>.jar -Declair.printToConsole
+```
+
+#### Run several instances of Eclair on the same host
+
+If you want to run several instance of eclair on the same machine, you'll have to use a separate `datadir` for each node. You'll also have to use different ports for each running instance of Eclair.
+
+For example, let's run two nodes (Alice and Bob) on the same host. Start by creating a folder for each node:
+
+```shell
+mkdir ~/.eclair/alice
+mkdir ~/.eclair/bob
+```
+
+Create a configuration file `~/.eclair/alice/eclair.conf` for Alice using port 9735:
+
+```conf
+eclair.node-alias=alice
+eclair.server.port=9735
+
+eclair.api.enabled=true
+eclair.api.port=9000
+eclair.api.password=foo
+```
+
+Create a configuration file `~/.eclair/bob/eclair.conf` for Bob using port 9736:
+
+```conf
+eclair.node-alias=bob
+eclair.server.port=9736
+
+eclair.api.enabled=true
+eclair.api.port=9001
+eclair.api.password=bar
+```
+
+You can now start both nodes on the same host:
+
+```shell
+java -Declair.datadir=$HOME/.eclair/alice -jar eclair-node-<version>.jar
+java -Declair.datadir=$HOME/.eclair/bob -jar eclair-node-<version>.jar
+```
 
 ## Docker
 
