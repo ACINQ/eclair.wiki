@@ -32,8 +32,7 @@ name                         | description                              | defaul
 
 This is a common configuration file which overrides the default server port, node's label and node's color:
 
-```shell
-
+```conf
 # server port
 eclair.server.port=9737
 
@@ -42,14 +41,25 @@ eclair.node-alias="my node"
 
 # rgb node's color
 eclair.node-color=49daaa
+```
 
+#### API enabled
+
+To enable the API (required to use the CLI), add the following:
+
+```conf
+eclair.api.enabled=true
+# You should set a real password here.
+eclair.api.password=foobar
+# Make sure this port isn't accessible from the internet!
+eclair.api.port=8080
 ```
 
 #### Public node
 
 To make your node public, add a public ip:
 
-```shell
+```conf
 eclair.server.public-ips=[x.x.x.x]
 ```
 
