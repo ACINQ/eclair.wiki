@@ -45,16 +45,16 @@ Then open a channel with endurance:
 eclair-cli open --nodeId=03933884aaf1d6b108397e5efe5c86bcf2d8ca8d2f700eda99db9214fc2712b134 --fundingSatoshis=14000000
 ```
 
-## Example 2: pay a payment request with eclair-cli
+## Example 2: pay an invoice with eclair-cli
 
 ```shell
-eclair-cli send --invoice=lntb17u1pdthhsdpp5z5am8.......
+eclair-cli payinvoice --invoice=lntb17u1pdthhsdpp5z5am8.......
 ```
 
 ## Example 3: generate a payment request for 1 mBTC
 
 ```shell
-eclair-cli receive --amountMsat=100000000 --description="my first invoice"
+eclair-cli createinvoice --amountMsat=100000000 --description="my first invoice"
 ```
 
 This command will return a lightning payment request, such as:
