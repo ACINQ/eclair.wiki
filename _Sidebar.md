@@ -12,4 +12,4 @@ Go to [our Gitter](https://gitter.im/ACINQ/eclair) if you have any questions!
 ### Tools
 
 * [Demo shop](https://starblocks.acinq.co)
-* [Explorer](https://explorer.acinq.co)
+* [Network Explorer](https://explorer.acinq.co)
