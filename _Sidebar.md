@@ -3,8 +3,8 @@ Go to [our Gitter](https://gitter.im/ACINQ/eclair) if you have any questions!
 ### Summary
 
 * [Install](https://github.com/ACINQ/eclair/wiki/Install)
-* [Run](https://github.com/ACINQ/eclair/wiki/Run)
 * [Configure](https://github.com/ACINQ/eclair/wiki/Configure)
+* [Run](https://github.com/ACINQ/eclair/wiki/Run)
 * [Usage instructions](https://github.com/ACINQ/eclair/wiki/Usage)
 * [API](https://github.com/ACINQ/eclair/wiki/API)
 * [FAQ](https://github.com/ACINQ/eclair/wiki/FAQ)
