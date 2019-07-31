@@ -4,12 +4,12 @@ Eclair is supported on the following platforms:
 
 * Linux - as an executable JAR file
 * Mac OS - as an executable JAR file
-* Windows - as an executable JAR file. An installer is also available.
+* Windows - as an executable JAR file
 
 ### Prerequisites
 
-* Java [OpenJDK 11](https://jdk.java.net/11/).
-* [Bitcoin Core](https://github.com/bitcoin/bitcoin) 0.16.3 or newer: _synchronized_, _segwit-ready_, **_zeromq-enabled_**, _non-pruning_, _tx-indexing_ [Bitcoin Core](https://github.com/bitcoin/bitcoin) node. 
+* Java [OpenJDK 11](https://adoptopenjdk.net/?variant=openjdk11&jvmVariant=hotspot).
+* [Bitcoin Core](https://github.com/bitcoin/bitcoin) 0.17.1 or newer: _synchronized_, _segwit-ready_, **_zeromq-enabled_**, _non-pruning_, _tx-indexing_ [Bitcoin Core](https://github.com/bitcoin/bitcoin) node. 
 
 See below for the minimal required bitcoin configuration.
 
