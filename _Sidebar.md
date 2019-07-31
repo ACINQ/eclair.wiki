@@ -8,8 +8,8 @@ Go to [our Gitter](https://gitter.im/ACINQ/eclair) if you have any questions!
 * [CLI](https://github.com/ACINQ/eclair/wiki/Usage)
 * [API](https://github.com/ACINQ/eclair/wiki/API)
 * [Guides](https://github.com/ACINQ/eclair/wiki/Guides)
-  * [Customize Logging](https://github.com/ACINQ/eclair/wiki/Guides/Logging)
-  * [Run with Tor](https://github.com/ACINQ/eclair/wiki/Guides/Tor)
+  * [Customize Logging](https://github.com/ACINQ/eclair/wiki/Logging)
+  * [Run with Tor](https://github.com/ACINQ/eclair/wiki/Tor)
 * [FAQ](https://github.com/ACINQ/eclair/wiki/FAQ)
 
 ### Tools
