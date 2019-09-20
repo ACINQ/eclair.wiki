@@ -7,7 +7,7 @@ If you still want the "executable" eclair goodie, follow the instructions below:
 * Create a `run-eclair.bat` file somewhere on your disk, with the following content:
 
 ```bat
-start /B javaw -Declair.datadir=C:\path\to\node\datadir -jar C:\path\to\eclair-node-gui-0.3-2a89cf7.jar
+start /B javaw -Declair.datadir=C:\path\to\node\datadir -jar C:\path\to\eclair-node-gui-<version>.jar
 ```
 
 * Replace the `C:\path\to\...` sections with the correct values for your system.
