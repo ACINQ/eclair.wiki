@@ -10,8 +10,3 @@ And node C goes down. B will publish a channel update for channel `bc` with the 
 There are other cases when a channel becomes disabled, for example when its balance goes below reserve...
 
 Note that you can have multiple channels between the same nodes, and that some of them can be enabled while others are disabled (i.e. enable/disable is channel-specific, not node-specific).
-
-## Where has the Windows executable gone?
-
-Starting with version 0.3, the `.exe` Windows installer has been removed.
-Follow the instructions [here](https://github.com/ACINQ/eclair/wiki/Executable-Eclair-on-Windows) if you need one.
