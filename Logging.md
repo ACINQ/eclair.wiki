@@ -5,13 +5,13 @@ By default the logging level is set to `INFO` for the whole application.
 To use a different configuration, and override the internal `logback.xml`, run:
 
 ```shell
-java -Dlogback.configurationFile=/path/to/logback-custom.xml -jar eclair-node-<version>.jar
+eclair-node.sh -Dlogback.configurationFile=/path/to/logback-custom.xml
 ```
 
 If you want parts of the application to log at the `DEBUG` logging level, you will also need to override `akka.loglevel`:
 
 ```shell
-java -Dakka.loglevel=DEBUG -Dlogback.configurationFile=/path/to/logback-custom.xml -jar eclair-node-<version>.jar
+eclair-node.sh -Dakka.loglevel=DEBUG -Dlogback.configurationFile=/path/to/logback-custom.xml
 ```
 
 You can find the default `logback.xml` file [here](https://github.com/ACINQ/eclair/blob/master/eclair-node/src/main/resources/logback.xml). It logs everything more serious than `INFO` to a rolling file.
