@@ -1,14 +1,21 @@
 ## Basic usage
 
-Go to the folder containing the Eclair JAR file and run the following command:
+Go to the folder containing the Eclair package, navigate to the `bin` folder and run the following command:
 
 ```shell
-# Without a user interface
-java -jar eclair-node-<version>.jar
+# Without a user interface (Linux, MacOS)
+eclair-node.sh
 
-# With a User Interface
-java -jar eclair-node-gui-<version>.jar
+# Without a user interface (Windows)
+eclair-node.bat
+
+# With a User Interface (Linux, MacOS)
+eclair-node-gui.sh
+
+# With a User Interface (Windows)
+eclair-node-gui.bat
 ```
+
 This will start your node with the basic configuration, its data directory pointing to `~/.eclair`. This data directory or `datadir` is the folder where eclair stores all its data, such as its configuration, your seed, the output logs, the database...
 
 ## Run with advanced options
@@ -20,8 +27,8 @@ For advanced use cases you can change the way the eclair node is started through
 You can run a GUI version of eclair without the GUI by providing the `eclair.headless` parameter.
 
 ```shell
-# Headless mode with the GUI JaR
-java -jar eclair-node-gui-<version>.jar -Declair.headless
+# Headless mode with the GUI
+eclair-node-gui.sh -Declair.headless
 ```
 
 #### Change the data directory
@@ -29,7 +36,7 @@ java -jar eclair-node-gui-<version>.jar -Declair.headless
 The default data directory is `~/.eclair`. You can change this with the `eclair.datadir` parameter.
 
 ```shell
-java -jar eclair-node-<version>.jar -Declair.datadir="/path/to/custom/eclair/data/folder"
+eclair-node.sh -Declair.datadir="/path/to/custom/eclair/data/folder"
 ```
 
 #### Print to stdout when running
@@ -38,7 +45,7 @@ If you wish to log in the console in addition to `eclair.log`, add the `eclair.p
 eclair logs are found in the `datadir` directory, in the `eclair.log` file.
 
 ```shell
-java -jar eclair-node-<version>.jar -Declair.printToConsole
+eclair-node.sh -Declair.printToConsole
 ```
 
 #### Run several instances of Eclair on the same host
@@ -77,8 +84,8 @@ eclair.api.password=bar
 You can now start both nodes on the same host:
 
 ```shell
-java -Declair.datadir=$HOME/.eclair/alice -jar eclair-node-<version>.jar
-java -Declair.datadir=$HOME/.eclair/bob -jar eclair-node-<version>.jar
+eclair-node.sh -Declair.datadir=$HOME/.eclair/alice
+eclair-node.sh -Declair.datadir=$HOME/.eclair/bob
 ```
 
 ## Docker
