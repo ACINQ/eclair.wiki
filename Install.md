@@ -2,9 +2,9 @@
 
 Eclair is supported on the following platforms:
 
-* Linux - as an executable JAR file
-* Mac OS - as an executable JAR file
-* Windows - as an executable JAR file
+* Linux - as an executable JAR package
+* Mac OS - as an executable JAR package
+* Windows - as an executable JAR package
 
 ### Prerequisites
 
@@ -33,14 +33,14 @@ zmqpubrawtx=tcp://127.0.0.1:29000
 
 ## Manual installation (Linux, MacOS, Windows)
 
-Download the latest JAR files from https://github.com/ACINQ/eclair/releases and move the JAR to your preferred folder.
+Download the latest release from https://github.com/ACINQ/eclair/releases and unzip it to your preferred folder. It contains start-up scripts in the `bin` folder.
 
-The eclair node JAR file are named as follows, pick the one you prefer:
+The eclair node scripts are named as follows, pick the one you prefer:
 
 ```shell
 # Without a user interface
-eclair-node-<version>.jar
+eclair-node-<version>.<sh|bat>
 
 # With a User Interface
-eclair-node-gui-<version>.jar
+eclair-node-gui-<version>.<sh|bat>
 ```
