@@ -9,7 +9,7 @@ Eclair is supported on the following platforms:
 ### Prerequisites
 
 * Java [OpenJDK 11](https://adoptopenjdk.net/?variant=openjdk11&jvmVariant=hotspot).
-* [Bitcoin Core](https://github.com/bitcoin/bitcoin) 0.17.1 or newer: _synchronized_, _segwit-ready_, **_zeromq-enabled_**, _non-pruning_, _tx-indexing_ [Bitcoin Core](https://github.com/bitcoin/bitcoin) node. 
+* [Bitcoin Core](https://github.com/bitcoin/bitcoin) 0.19.1 or newer: _synchronized_, _segwit-ready_, **_zeromq-enabled_**, _non-pruning_, _tx-indexing_ [Bitcoin Core](https://github.com/bitcoin/bitcoin) node. 
 
 Eclair will use any BTC it finds in the Bitcoin Core wallet to fund any channels you choose to open.
 Eclair will return BTC from closed channels to this wallet.
