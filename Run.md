@@ -3,17 +3,11 @@
 Go to the folder containing the Eclair package, navigate to the `bin` folder and run the following command:
 
 ```shell
-# Without a user interface (Linux, MacOS)
+# Linux, MacOS
 eclair-node.sh
 
-# Without a user interface (Windows)
+# Windows
 eclair-node.bat
-
-# With a User Interface (Linux, MacOS)
-eclair-node-gui.sh
-
-# With a User Interface (Windows)
-eclair-node-gui.bat
 ```
 
 This will start your node with the basic configuration, its data directory pointing to `~/.eclair`. This data directory or `datadir` is the folder where eclair stores all its data, such as its configuration, your seed, the output logs, the database...
@@ -21,15 +15,6 @@ This will start your node with the basic configuration, its data directory point
 ## Run with advanced options
 
 For advanced use cases you can change the way the eclair node is started through Java environment variables. Most users won't need this and can skip this section. If you simply want to change your node's internal configuration, please see the [Configure](https://github.com/ACINQ/eclair/wiki/Configure) page.
-
-#### Run Eclair GUI in headless mode
-
-You can run a GUI version of eclair without the GUI by providing the `eclair.headless` parameter.
-
-```shell
-# Headless mode with the GUI
-eclair-node-gui.sh -Declair.headless
-```
 
 #### Change the data directory
 
