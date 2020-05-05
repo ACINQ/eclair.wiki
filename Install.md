@@ -35,12 +35,8 @@ zmqpubrawtx=tcp://127.0.0.1:29000
 
 Download the latest release from https://github.com/ACINQ/eclair/releases and unzip it to your preferred folder. It contains start-up scripts in the `bin` folder.
 
-The eclair packages are named as follows, pick the one you prefer:
+The eclair package is named as follows:
 
 ```shell
-# Without a user interface
 eclair-node-<version>.zip
-
-# With a User Interface
-eclair-node-gui-<version>.zip
 ```
