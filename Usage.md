@@ -79,5 +79,5 @@ eclair-cli channels | jq '.[] | select(.state == "NORMAL")'
 ## Example 5: compute your total balance across all channels
 We divide by `1000` because we want satoshis, not millisatoshis.
 ```shell
-eclair-cli channels | jq '.[] | .channelId' | xargs -L 1 ./eclair-cli channel | jq  -s 'map(.balanceMsat / 1000) | add'
+eclair-cli usablebalances | jq 'map(.canSend / 1000) | add'
 ```
