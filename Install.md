@@ -22,8 +22,6 @@ testnet=1
 server=1
 txindex=1
 
-addresstype=p2sh-segwit
-
 rpcuser=XXX
 rpcpassword=XXX
 
