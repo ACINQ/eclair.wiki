@@ -1,13 +1,5 @@
 Eclair started supporting [multi-part payments](https://github.com/lightningnetwork/lightning-rfc/blob/master/04-onion-routing.md#basic-multi-part-payments) in v0.3.3.
 
-There are multiple ways you can use multi-part payments with Eclair.
-
-First of all, you need to activate the feature. Update your `eclair.conf` with the following values:
-
-```conf
-eclair.features="028a8a"
-```
-
 ## Receiving multi-part payments
 
 Once the feature is activated, your eclair node will generate invoices that can be paid using MPP.
