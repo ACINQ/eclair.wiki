@@ -13,7 +13,7 @@ Eclair is supported on the following platforms:
 
 Eclair will use any BTC it finds in the Bitcoin Core wallet to fund any channels you choose to open.
 Eclair will return BTC from closed channels to this wallet.
-You can configure your Bitcoin Node to use either `p2sh-segwit` addresses or `bech32` addresses, Eclair is compatible with both modes.
+You must configure your Bitcoin Node to use `bech32` (segwit) addresses.
 
 See below for the minimal required bitcoin configuration.
 
