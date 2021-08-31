@@ -25,7 +25,7 @@ txindex=1
 rpcuser=XXX
 rpcpassword=XXX
 
-zmqpubrawblock=tcp://127.0.0.1:29000
+zmqpubhashblock=tcp://127.0.0.1:29000
 zmqpubrawtx=tcp://127.0.0.1:29000
 ```
 
