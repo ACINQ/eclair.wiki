@@ -46,6 +46,7 @@ eclair-cli open --nodeId=03933884aaf1d6b108397e5efe5c86bcf2d8ca8d2f700eda99db921
 ```
 
 This will broadcast a funding transaction to the bitcoin blockchain.
+Once that transaction is confirmed, your lightning channel will be ready for off-chain payments.
 
 :warning: You should NEVER use RBF to bump the fees of that funding transaction, otherwise you won't be able to recover your funds unless your peer cooperates. If the transaction doesn't confirm, you should use CPFP to bump the fees.
 
