@@ -45,6 +45,10 @@ Then open a channel with endurance:
 eclair-cli open --nodeId=03933884aaf1d6b108397e5efe5c86bcf2d8ca8d2f700eda99db9214fc2712b134 --fundingSatoshis=14000000
 ```
 
+This will broadcast a funding transaction to the bitcoin blockchain.
+
+:warning: You should NEVER use RBF to bump the fees of that funding transaction, otherwise you won't be able to recover your funds unless your peer cooperates. If the transaction doesn't confirm, you should use CPFP to bump the fees.
+
 ## Example 2: pay an invoice with eclair-cli
 
 ```shell
